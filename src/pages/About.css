@@ -1,0 +1,124 @@
+.pt-32 {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.page-title {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+}
+
+.profile-card {
+  margin-bottom: 4rem;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.profile-image-container {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--color-primary-light);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid rgba(212, 175, 55, 0.2);
+}
+
+.profile-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-primary-light), var(--color-bg));
+}
+
+.initials {
+  font-size: 5rem;
+  color: var(--color-accent);
+  font-family: var(--font-serif);
+  opacity: 0.5;
+}
+
+.profile-name {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.profile-title {
+  color: var(--color-accent);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.profile-bio {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.credentials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.cred-card {
+  text-align: center;
+}
+
+.cred-icon {
+  color: var(--color-accent);
+  margin-bottom: 1.5rem;
+}
+
+.cred-card h3 {
+  margin-bottom: 1.5rem;
+  color: #fff;
+}
+
+.cred-list {
+  list-style: none;
+  text-align: left;
+}
+
+.cred-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-text-muted);
+}
+
+.cred-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .profile-image-container {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  .cred-list {
+    text-align: center;
+  }
+  .cred-list li {
+    padding-left: 0;
+  }
+  .cred-list li::before {
+    display: none;
+  }
+}
